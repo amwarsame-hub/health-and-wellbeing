@@ -151,3 +151,4 @@ input[type=search]{height:44px;width:230px;max-width:100%;border:1px solid var(-
 .points li{padding:8px 0;border-bottom:1px solid var(--rule)}
 .words{font-size:clamp(22px,2.1vw,29px);font-style:italic;line-height:1.35;max-width:24em;margin:0;overflow-wrap:anywhere}
 .welcome img{height:100%;max-height:620px;object-fit:cover}
+.pics b,.pics small{overflow-wrap:anywhere}
