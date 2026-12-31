@@ -232,12 +232,15 @@ def main():
     for i, r in enumerate(book):
         post_page(i, r, book)
     page("index.html", SITE, f"""<div class="welcome"><img src="assets/welcome.webp" width="1024" height="1536" fetchpriority="high" alt="Ahmed smiling in gym clothes, arms folded and a towel over one shoulder, under the words Sinead &amp; Ahmed, From our Fitness Journey">
-<div><h1>Welcome</h1><p class="sub">Move, rest and feel well</p><p>Simple ideas for everyday health, saved in one place.</p><div class="act"><a href="#contents">See the topics</a><a href="a-z.html">Index</a></div></div></div>
-<section class="letter"><p class="lead">This is A&amp;S Health and Wellbeing, the sister site to A&amp;S Cookbook. It gathers posts from trainers, doctors and everyday people that we thought were worth keeping.</p>
-<div><p>There are short stretches for stiff mornings, workouts with no equipment, sound baths for busy heads, and questions worth taking to your GP.</p>
-<p>Each page has the key points and a link to the original, so you can watch it and follow the person who made it.</p>
-<p>We’re not health professionals. Being listed here doesn’t mean a post is proven or that we recommend it. Where one needs care, look for the “Good to know” note.</p>
-<p class="sign">A&amp;S</p></div></section>
+<div><h1>Welcome</h1><p class="sub">From Our Fitness Journey to Yours</p><p>Real People. Real Life. Small Steps. Feeling Better Together.</p><div class="act"><a href="#contents">See the topics</a><a href="a-z.html">Index</a></div></div></div>
+<section class="letter"><p class="lead">We’re Sinead &amp; Ahmed. No personal trainers, no medical experts, just an ordinary couple trying to be healthy, feel good and look after each other.</p>
+<div><p>We believe looking after yourself doesn’t need an expensive gym or a perfect routine. Just a little time, a bit of patience and the willingness to give something new a go.</p>
+<p>From morning stretches and simple home workouts to better sleep, calmer minds and questions worth asking your GP, these are the posts we’ve saved along the way. Each one has the key points and a link to the person who made it.</p>
+<p>Our approach is simple: move a little more, rest a little better and be kind to yourself, one small step at a time.</p>
+<p>We’re not experts, and this isn’t medical advice. We haven’t tried or checked everything here, so look for the “Good to know” notes, go at your own pace and speak to your GP or pharmacist about your own health.</p>
+<p><b>Small Steps. Shared Journey. Healthier Together.</b></p>
+<p>Made with love, and shared from our journey to yours.</p>
+<p class="sign">Sinead &amp; Ahmed</p></div></section>
 <section class="contents" id="contents"><div><h2>Contents</h2><p class="soft">{len(book)} posts in {len(TOPICS)} topics</p></div><div><ol>{contents}
 <li><a href="a-z.html"><span class="ld">Index<b>A to Z</b></span><span>Every post, and every main subject</span></a></li></ol></div></section>""",
          f"{len(book)} health and wellbeing posts in {len(TOPICS)} topics, with a full A to Z index.")
