@@ -1,6 +1,6 @@
 # A&S Health and Wellbeing
 
-140 saved health and wellbeing posts in 16 topics, with an A to Z index. Address: https://wellbeing.warsaai.com
+128 saved health and wellbeing posts in 16 topics, with an A to Z index. Address: https://wellbeing.warsaai.com
 
 Plain HTML, served from the root of `main` by GitHub Pages. Same look and method as A&S Cookbook.
 
