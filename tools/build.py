@@ -124,7 +124,7 @@ def page(path, title, body, desc, here=""):
 {body}
 </main>
 <footer class="foot"><div><p>We are not doctors, and nothing here is medical advice. Speak to your GP or pharmacist before you start, stop or change any treatment, tablet or supplement. In the UK, call 111 for urgent advice and 999 in an emergency.</p>
-<p>Key points are short summaries of other people’s posts. Photos are illustrations, not the creators’ own pictures.</p></div>
+<p>Key points are short summaries of other people’s posts. Photos beside posts are illustrations, not the creators’ own pictures.</p></div>
 <nav aria-label="Policies"><h2>About this site</h2>{policy_links}<a href="{up}credits.html">Photo credits</a></nav>
 {social()}
 <p class="promise">We do not collect any information from anyone who visits this website. <span>GitHub, which hosts the site, logs visitors’ IP addresses for its own security. We can’t see them.</span> <a href="{up}privacy.html">Read our privacy page</a></p></footer>
@@ -231,7 +231,7 @@ def main():
 
     for i, r in enumerate(book):
         post_page(i, r, book)
-    page("index.html", SITE, f"""<div class="welcome"><img src="assets/cover.webp" width="1536" height="1024" fetchpriority="high" alt="A path through a green forest in spring">
+    page("index.html", SITE, f"""<div class="welcome"><img src="assets/welcome.webp" width="1024" height="1536" fetchpriority="high" alt="Ahmed smiling in gym clothes, arms folded and a towel over one shoulder, under the words Sinead &amp; Ahmed, From our Fitness Journey">
 <div><h1>Welcome</h1><p class="sub">Move, rest and feel well</p><p>Simple ideas for everyday health, saved in one place.</p><div class="act"><a href="#contents">See the topics</a><a href="a-z.html">Index</a></div></div></div>
 <section class="letter"><p class="lead">This is A&amp;S Health and Wellbeing, the sister site to A&amp;S Cookbook. It gathers posts from trainers, doctors and everyday people that we thought were worth keeping.</p>
 <div><p>There are short stretches for stiff mornings, workouts with no equipment, sound baths for busy heads, and questions worth taking to your GP.</p>
@@ -247,9 +247,9 @@ def main():
          "Posts saved in this browser.", "saved.html")
     for key, name, first, text in POLICIES:
         page(f"{key}.html", name, f'<article class="plain policy"><h1>{name}</h1><p class="lead">{first}</p>{text}<p class="soft">Last updated {UPDATED}</p></article>', first, f"{key}.html")
-    used = sorted({r["photo"] for r in POSTS} | {t[3] for t in TOPICS} | {"path"})  # path is also the cover
+    used = sorted({r["photo"] for r in POSTS} | {t[3] for t in TOPICS})
     page("credits.html", "Photo credits", f"""<div class="plain"><h1>Photo credits</h1>
-<p>Photos come from Wikimedia Commons, under open licences or in the public domain. All are cropped.</p>
+<p>Apart from our own photo on the welcome page, photos come from Wikimedia Commons, under open licences or in the public domain. All of those are cropped.</p>
 <ul class="credits">{"".join(f"<li>{E(CREDITS[n][0])}: {credit(n)}</li>" for n in used)}</ul></div>""", "Photographers and licences.")
     page("404.html", "Page not found", '<div class="plain"><h1>That page isn’t here</h1><p>Try the <a href="/a-z.html">index</a> or the <a href="/index.html">contents</a>.</p></div>', "Page not found.")
     f = ROOT / "404.html"  # served at any depth, so its links must be absolute
